@@ -1,0 +1,41 @@
+# Node
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+
+# Logs
+logs/
+*.log
+log.txt
+
+# Env
+.env
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+.env
+.env.local
+.env.prod
+# OS
+.DS_Store
+Thumbs.db
+
+# Client build
+client/node_modules/
+client/.next/
+client/out/
+client/dist/
+
+# Server build
+server/node_modules/
+server/dist/
+
+# Misc
+*.pid

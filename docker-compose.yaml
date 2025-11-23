@@ -1,0 +1,32 @@
+services:
+  client:
+    build: /client
+    ports:
+      - "3000:3000"
+    networks:
+      - MERN_NET
+  server:
+    build: /server
+    ports:
+      - "3500:3500"
+    networks:
+      - MERN_NET
+    depends_on:
+      - mongoDB
+
+  mongoDB:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    networks:
+      - MERN_NET
+    volumes:
+      - mongo-data:/data/db
+
+networks:
+  MERN_NET:
+    driver: bridge
+
+volumes:
+  mongo-data:
+    driver: local
